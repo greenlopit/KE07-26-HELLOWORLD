@@ -52,4 +52,4 @@ jobs:
           app-name: 'WebAppMilan'
           slot-name: 'Production'
           package: .
-          publish-profile: ${{ secrets.AZUREAPPSERVICE_PUBLISHPROFILE_3AB55AFC371246F68B863C985013122E }}
+          publish-profile: ${{ secrets.AZUREAPPSERVICE_PUBLISHPROFILE_CEED29027C184B3DA70F05C2A6336838 }}
